@@ -4,4 +4,4 @@ This a collection of PostgreSQL Scripts I personally use for Troubleshooting the
 
 ★READ THIS WARNING★
 
-* Everything changes over time – My codebase/scripts and toolkits changes over time, These things worked for me. But, there is no guarantee they will work for you too, When using the recommendations from me or ChistaDATA or MinervaDB or MinervaSQL or any other online resources / Google,  You must test the advice before applying them to your production systems, and always invest in a robust Database DR solution, Thank you for understanding. 
+Everything changes over time – My codebase/scripts and toolkits changes over time, These things worked for me. But, there is no guarantee they will work for you too, When using the recommendations from me or ChistaDATA or MinervaDB or MinervaSQL or any other online resources / Google,  You must test the advice before applying them to your production systems, and always invest in a robust Database DR solution, Thank you for understanding. 
