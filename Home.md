@@ -1,1 +1,1 @@
-Welcome to the Troubleshooting-PostgreSQL-Performance wiki!
+PostgreSQL Troubleshooting Toolkit
