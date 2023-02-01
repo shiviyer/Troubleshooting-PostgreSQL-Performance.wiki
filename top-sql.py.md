@@ -1,0 +1,3 @@
+This code connects to a PostgreSQL database using the psycopg2 library, retrieves information about all active database connections using the pg_stat_activity view, and uses the psutil library to monitor the CPU usage, memory usage, and disk I/O of each process. If the CPU usage of a process exceeds 90%, its process ID, query, source, CPU usage, memory usage, and disk I/O are printed. The monitoring process is repeated every second.
+
+Note: This code is just a basic example and may need to be modified or extended depending on the specific requirements of your profiling task.
